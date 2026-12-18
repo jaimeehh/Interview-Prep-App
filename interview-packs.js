@@ -139,15 +139,17 @@ const INTERVIEW_PACKS = [
         "priority": "high",
         "questionEs": "¿Qué sabes de Insud Pharma?",
         "questionEn": "What do you know about Insud Pharma?",
-        "ideaEs": "Del principio activo al medicamento en el mercado.",
-        "ideaEn": "From active ingredient to marketed medicine.",
+        "ideaEs": "Chemo fabrica, Exeltis comercializa medicamentos de marca, Algenex produce proteínas y Bionanopharma desarrolla tecnologías de formulación.",
+        "ideaEn": "Chemo manufactures, Exeltis markets branded medicines, Algenex produces proteins and Bionanopharma develops formulation technologies.",
         "keywords": [
           "Chemo",
           "Exeltis",
+          "Algenex",
+          "Bionanopharma",
           "Xiromed"
         ],
-        "answerEs": "1. Cómo funciona el grupo\nInsud cubre desde el desarrollo y la fabricación hasta la comercialización.\n\n2. Ejemplos\nChemo desarrolla y fabrica principios activos y medicamentos terminados. Exeltis comercializa medicamentos de marca con foco en salud de la mujer. Xiromed opera en genéricos en Estados Unidos.\n\n3. Qué me interesa\nPara valorar un lanzamiento podéis conectar lo que pide el mercado con el coste y la capacidad real de suministro.",
-        "answerEn": "1. How the group works\nInsud spans development, manufacturing and commercialisation.\n\n2. Examples\nChemo develops and manufactures active ingredients and finished medicines. Exeltis markets branded medicines with a focus on women's health. Xiromed operates in US generics.\n\n3. What interests me\nA launch decision connects market demand with cost and supply capacity."
+        "answerEs": "Insud Pharma es un grupo farmacéutico internacional que cubre desde la investigación y el desarrollo hasta la fabricación y la comercialización. En su página «Qué hacemos» destaca cuatro negocios.\n\n1. Chemo · Desarrollo y fabricación\nDesarrolla y fabrica tanto principios activos, que son los ingredientes que producen el efecto del medicamento, como productos terminados, por ejemplo comprimidos o inyectables. También puede desarrollar o fabricar por encargo para otros laboratorios.\n\n2. Exeltis · Medicamentos de marca\nComercializa medicamentos de marca con un foco importante en salud de la mujer. También trabaja en otras áreas, como sistema nervioso central.\n\n3. Algenex · Biotecnología\nEstá especializada en producir proteínas recombinantes mediante biotecnología, con aplicaciones en salud humana y animal.\n\n4. Bionanopharma · Tecnología farmacéutica\nDesarrolla tecnologías como nanofibras y nanopartículas para mejorar cómo se formula y se administra un producto farmacéutico.\n\nEl grupo también comercializa genéricos en Estados Unidos a través de Xiromed. Lo que me interesa para este puesto es que, al valorar un lanzamiento, podéis conectar lo que pide el mercado con el coste, la fecha de entrada y la capacidad real de suministro.",
+        "answerEn": "Insud Pharma is an international pharmaceutical group covering research, development, manufacturing and commercialisation. Its “What we do” page highlights four businesses.\n\n1. Chemo · Development and manufacturing\nIt develops and manufactures active ingredients, which produce the medicine's effect, and finished products such as tablets or injectables. It also offers contract development and manufacturing for other companies.\n\n2. Exeltis · Branded medicines\nIt markets branded medicines with a strong focus on women's health. It also operates in areas such as the central nervous system.\n\n3. Algenex · Biotechnology\nIt specialises in producing recombinant proteins for applications including human and animal health.\n\n4. Bionanopharma · Pharmaceutical technology\nIt develops technologies such as nanofibres and nanoparticles to improve how pharmaceutical products are formulated and delivered.\n\nThe group also markets generics in the US through Xiromed. What interests me about the role is that assessing a launch means connecting market demand with cost, timing and actual supply capacity."
       },
       {
         "id": "insud-fit",
