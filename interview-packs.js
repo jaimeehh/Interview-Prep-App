@@ -126,6 +126,132 @@ const INTERVIEW_PACKS = [
     ]
   },
   {
+    "id": "insud-pharma-data-analyst",
+    "company": "Insud Pharma",
+    "role": "Data Analyst",
+    "stage": "Entrevista con Claudia Relats · Cartera y Alianzas",
+    "accent": "💊",
+    "description": "Industria farmacéutica, Insud Pharma y análisis de oportunidades de lanzamiento.",
+    "questions": [
+      {
+        "id": "insud-company",
+        "category": "Empresa",
+        "priority": "high",
+        "questionEs": "¿Qué sabes de Insud Pharma?",
+        "questionEn": "What do you know about Insud Pharma?",
+        "ideaEs": "Del principio activo al medicamento en el mercado.",
+        "ideaEn": "From active ingredient to marketed medicine.",
+        "keywords": [
+          "Chemo",
+          "Exeltis",
+          "Xiromed"
+        ],
+        "answerEs": "1. Cómo funciona el grupo\nInsud cubre desde el desarrollo y la fabricación hasta la comercialización.\n\n2. Ejemplos\nChemo desarrolla y fabrica principios activos y medicamentos terminados. Exeltis comercializa medicamentos de marca con foco en salud de la mujer. Xiromed opera en genéricos en Estados Unidos.\n\n3. Qué me interesa\nPara valorar un lanzamiento podéis conectar lo que pide el mercado con el coste y la capacidad real de suministro.",
+        "answerEn": "1. How the group works\nInsud spans development, manufacturing and commercialisation.\n\n2. Examples\nChemo develops and manufactures active ingredients and finished medicines. Exeltis markets branded medicines with a focus on women's health. Xiromed operates in US generics.\n\n3. What interests me\nA launch decision connects market demand with cost and supply capacity."
+      },
+      {
+        "id": "insud-fit",
+        "category": "Motivación",
+        "priority": "high",
+        "questionEs": "¿Por qué Insud y qué aportarías como Data Analyst?",
+        "questionEn": "Why Insud, and what would you bring as a Data Analyst?",
+        "ideaEs": "ASISA → SQL y Python → decisiones de cartera.",
+        "ideaEn": "ASISA → SQL and Python → portfolio decisions.",
+        "keywords": [
+          "ASISA",
+          "SQL",
+          "Python"
+        ],
+        "answerEs": "En ASISA participé en la extracción y transformación de datos en SQL Server y automaticé informes con Python. Me gustó entender qué necesitaba saber el equipo y preparar los datos para responderlo.\n\nEn Insud aplicaría ese mismo enfoque a preguntas como qué mercado estudiar primero o cuánto cambia el margen si se retrasa un lanzamiento.",
+        "answerEn": "At ASISA I worked on extracting and transforming data in SQL Server and automated reporting in Python. I enjoyed understanding the team's questions and preparing data to answer them.\n\nAt Insud I would apply that approach to questions such as which market to study first or how a delay affects launch margin."
+      },
+      {
+        "id": "insud-market",
+        "category": "Mercado · KPIs",
+        "priority": "high",
+        "questionEs": "¿Qué métricas seguirías para saber si crece el mercado de un genérico?",
+        "questionEn": "Which metrics would you track to see whether a generic market is growing?",
+        "ideaEs": "Unidades, euros y cuota por país y canal.",
+        "ideaEn": "Units, revenue and share by country and channel.",
+        "keywords": [
+          "volumen",
+          "precio",
+          "cuota",
+          "canal"
+        ],
+        "answerEs": "1. Demanda\nMiraría cómo cambian las unidades vendidas y las prescripciones, por país y canal.\n\n2. Valor\nRevisaría la facturación y el precio medio. Pasar de 100.000 cajas a 10 € a 110.000 cajas a 8 € supone vender un 10 % más de unidades, mientras los ingresos caen de 1 millón a 880.000 €.\n\n3. Competencia\nVería quién gana cuota y cuántos competidores hay. Para valorar la oportunidad de Insud añadiría nuestra cuota estimada, precio neto, coste y fecha de entrada.",
+        "answerEn": "1. Demand\nI would track units sold and prescriptions by country and channel.\n\n2. Value\nI would check revenue and average price. Going from 100,000 packs at €10 to 110,000 at €8 means 10% more units while revenue drops from €1 million to €880,000.\n\n3. Competition\nI would check who gains share and how many competitors are active. To evaluate the opportunity for Insud I would add expected share, net price, cost and entry date."
+      },
+      {
+        "id": "insud-launch",
+        "category": "Caso · Cartera",
+        "priority": "high",
+        "questionEs": "¿Cómo decidirías si merece la pena lanzar un genérico en España?",
+        "questionEn": "How would you assess whether to launch a generic in Spain?",
+        "ideaEs": "Demanda, fecha viable y margen.",
+        "ideaEn": "Demand, feasible launch date and margin.",
+        "keywords": [
+          "patentes",
+          "registro",
+          "suministro",
+          "escenarios"
+        ],
+        "answerEs": "1. Mercado\nEstimo cuántas cajas podemos vender y a qué precio cuando entremos.\n\n2. Viabilidad\nValido con Legal, Regulatorio y Operaciones cuándo podríamos comercializar y suministrar.\n\n3. Escenarios\nComparo lanzar a tiempo con lanzar seis meses más tarde. Con 10.000 cajas a 5 € ingresaría 50.000 €. Si más tarde vendo 6.000 a 4 €, ingresaría 24.000 €. Restaría los costes de cada escenario para ver si el proyecto sigue compensando.",
+        "answerEn": "1. Market\nEstimate how many packs we can sell and at what price when we enter.\n\n2. Feasibility\nCheck the launch and supply timeline with Legal, Regulatory and Operations.\n\n3. Scenarios\nCompare an on-time launch with a six-month delay. Sales of 10,000 packs at €5 generate €50,000. Selling 6,000 at €4 later generates €24,000. I would then subtract costs in each scenario to see if the project still makes sense."
+      },
+      {
+        "id": "insud-industry",
+        "category": "Industria farmacéutica",
+        "priority": "high",
+        "questionEs": "¿Cómo llega un medicamento al mercado?",
+        "questionEn": "How does a medicine reach the market?",
+        "ideaEs": "Seleccionar, desarrollar, autorizar, suministrar y vigilar.",
+        "ideaEn": "Select, develop, authorise, supply and monitor.",
+        "keywords": [
+          "I+D",
+          "regulatorio",
+          "calidad",
+          "farmacovigilancia"
+        ],
+        "answerEs": "1. Elegir y desarrollar\nCartera evalúa la oportunidad. I+D desarrolla el producto o se colabora con un socio.\n\n2. Autorizar y suministrar\nRegulatorio prepara la documentación. Operaciones fabrica, Calidad verifica los lotes y Logística organiza las entregas. Acceso y Comercial trabajan las condiciones para llegar al canal.\n\n3. Vigilar la seguridad\nFarmacovigilancia recoge y evalúa sospechas de efectos adversos. Si aparece un patrón, se investiga si hay una señal de seguridad.",
+        "answerEn": "1. Select and develop\nPortfolio evaluates the opportunity. R&D develops the medicine, or the company works with a partner.\n\n2. Authorise and supply\nRegulatory prepares the submission. Operations manufactures, Quality checks batches and Logistics coordinates deliveries. Market Access and Commercial work on getting the product into the channel.\n\n3. Monitor safety\nPharmacovigilance collects and assesses suspected adverse reactions. An emerging pattern may warrant investigation as a safety signal."
+      },
+      {
+        "id": "insud-alliances",
+        "category": "Cartera y alianzas",
+        "priority": "high",
+        "questionEs": "¿Cómo compararías desarrollar un producto internamente con licenciarlo de un socio?",
+        "questionEn": "How would you compare developing a product in-house with licensing it from a partner?",
+        "ideaEs": "Cuánto cuesta, cuándo podemos lanzar y de quién dependemos.",
+        "ideaEn": "Cost, launch timing and supplier dependence.",
+        "keywords": [
+          "licencia",
+          "plazo",
+          "margen",
+          "suministro"
+        ],
+        "answerEs": "Compararía cuándo podemos lanzar con cada opción y cuánto margen deja. Si el socio ya tiene avanzado el producto, estimaría cuánto vale llegar antes y lo compararía con el anticipo, los pagos por hitos y el precio de suministro.\n\nTambién comprobaría en qué países tendría derechos Insud, qué volúmenes garantiza el socio y qué pasa si se retrasa.",
+        "answerEn": "I would compare when we could launch under each option and the margin each leaves. If the partner is already further along, I would estimate the value of entering earlier and compare it with the upfront fee, milestone payments and supply price.\n\nI would check which territories Insud could sell in, what volumes the partner guarantees and what happens if delivery is delayed."
+      },
+      {
+        "id": "insud-collaboration",
+        "category": "Encaje con Claudia",
+        "priority": "high",
+        "questionEs": "¿Cómo trabajarías conmigo si te pido evaluar una oportunidad?",
+        "questionEn": "How would you work with me if I asked you to evaluate an opportunity?",
+        "ideaEs": "Entender la decisión y enseñar qué dato la puede cambiar.",
+        "ideaEn": "Clarify the decision and show which input could change it.",
+        "keywords": [
+          "Claudia Relats",
+          "Portfolio",
+          "priorización"
+        ],
+        "answerEs": "Primero te preguntaría qué decisión necesitas tomar. Si quieres decidir si seguir estudiando un genérico, prepararía una comparación sencilla de mercado, margen esperado y fecha de lanzamiento. Te enseñaría qué datos están validados y qué supuesto puede cambiar la recomendación.\n\nPregunta para Claudia\n«Cuando tu equipo tiene opiniones distintas sobre un lanzamiento, ¿qué esperas del analista para ayudaros a decidir?»",
+        "answerEn": "I would first ask what decision you need to make. If you need to decide whether to investigate a generic further, I would compare market size, expected margin and launch date. I would show which figures are confirmed and which assumption could change the recommendation.\n\nQuestion for Claudia\n‘When your team disagrees about a launch, what do you expect from the analyst to help you decide?’"
+      }
+    ]
+  },
+  {
     id: 'ibm-early-associates-2027',
     company: 'IBM',
     role: 'Early Associates Internship Program 2027',
