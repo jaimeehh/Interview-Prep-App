@@ -126,6 +126,199 @@ const INTERVIEW_PACKS = [
     ]
   },
   {
+    "id": "rovi-safety-clinical-data",
+    "company": "ROVI",
+    "role": "Beca Sistemas de Datos de Seguridad y Clínicos",
+    "stage": "Fase final · Departamento Médico · Alejandro Aznar",
+    "accent": "🧪",
+    "description": "Farmacovigilancia, datos clínicos, pruebas de usuario y soporte. Preparación en español e inglés.",
+    "questions": [
+      {
+        "id": "rovi-interviewer",
+        "category": "Entrevistador",
+        "priority": "high",
+        "questionEs": "¿Quién es Alejandro Aznar y cómo enfocarías la conversación?",
+        "questionEn": "Who is Alejandro Aznar and how would you approach the conversation?",
+        "ideaEs": "Conecta tu experiencia en datos con el trabajo diario del equipo.",
+        "ideaEn": "Connect your data experience with the team's daily work.",
+        "keywords": [
+          "Alejandro Aznar",
+          "sistemas",
+          "soporte"
+        ],
+        "answerEs": "1. Su función\nAlejandro Aznar Casado es especialista técnico en sistemas de datos de seguridad en ROVI. Su perfil público sitúa su trabajo en sistemas de datos de seguridad y clínicos. La información pública sobre sus puestos anteriores es limitada.\n\n2. Qué prepararía\nPor su función y por la oferta, prepararía cómo probar una actualización, comprobar un dato que no cuadra y explicar una incidencia a un usuario del Departamento Médico.\n\n3. Qué preguntaría\n«¿Qué parte del trabajo asumiría primero la persona en beca: probar cambios, apoyar a usuarios o preparar informes? ¿Me puedes poner un ejemplo real?»",
+        "answerEn": "1. His role\nAlejandro Aznar Casado is a technical specialist in safety data systems at ROVI. His public profile describes work in safety and clinical data systems. Public details about his earlier roles are limited.\n\n2. What I would prepare\nGiven his role and the job description, I would prepare examples of testing an update, investigating a data discrepancy and explaining an issue to a Medical Department user.\n\n3. What I would ask\n“Which task would the intern take on first: testing changes, supporting users or preparing reports? Could you give me a real example?”"
+      },
+      {
+        "id": "rovi-company",
+        "category": "Empresa",
+        "priority": "high",
+        "questionEs": "¿Qué sabes de ROVI?",
+        "questionEn": "What do you know about ROVI?",
+        "ideaEs": "Heparinas, innovación propia y fabricación a terceros.",
+        "ideaEn": "Heparins, proprietary innovation and contract manufacturing.",
+        "keywords": [
+          "heparinas",
+          "Okedi",
+          "CDMO"
+        ],
+        "answerEs": "1. Medicamentos\nROVI es una farmacéutica española con actividad internacional. Entre sus productos de prescripción destacan las heparinas de bajo peso molecular, como la bemiparina y el biosimilar de enoxaparina.\n\n2. Desarrollo propio\nSu tecnología ISM permite formular medicamentos inyectables de liberación prolongada. Okedi, una presentación de risperidona, es un ejemplo.\n\n3. Fabricación para otros laboratorios\nTambién desarrolla y fabrica productos para terceros, con formatos como jeringas precargadas, viales y formas sólidas orales.\n\n4. Conexión con la beca\nMe interesa cómo el Departamento Médico usa sistemas para manejar datos clínicos y de seguridad que tienen que ser fiables y trazables.",
+        "answerEn": "1. Medicines\nROVI is a Spanish pharmaceutical company with international operations. Its prescription portfolio includes low-molecular-weight heparins such as bemiparin and its enoxaparin biosimilar.\n\n2. Proprietary development\nIts ISM technology is used for prolonged-release injectables. Okedi, a formulation of risperidone, is an example.\n\n3. Contract manufacturing\nROVI also develops and manufactures products for other companies, including prefilled syringes, vials and oral solid dosage forms.\n\n4. Connection to the internship\nI am interested in how the Medical Department uses systems to manage reliable and traceable clinical and safety data."
+      },
+      {
+        "id": "rovi-motivation",
+        "category": "Motivación",
+        "priority": "high",
+        "questionEs": "¿Por qué te interesa esta beca y qué aportarías?",
+        "questionEn": "Why are you interested in this internship and what would you bring?",
+        "ideaEs": "ASISA → calidad de datos → sistemas para el Departamento Médico.",
+        "ideaEn": "ASISA → data quality → Medical Department systems.",
+        "keywords": [
+          "ASISA",
+          "SQL Server",
+          "Python",
+          "usuarios"
+        ],
+        "answerEs": "En ASISA participé en la extracción y transformación de datos con SQL Server y en la automatización de informes con Python. Me gustó seguir el proceso desde el dato de origen hasta el informe que utiliza el equipo.\n\nEn ROVI me interesa aplicar esa base a sistemas de farmacovigilancia y ensayos clínicos. Puedo aportar experiencia preparando datos y automatizando tareas, y quiero aprender cómo se prueban los cambios y se documentan en un entorno regulado.",
+        "answerEn": "At ASISA I worked on extracting and transforming data in SQL Server and automating reports with Python. I enjoyed following the data from its source to the report the team uses.\n\nAt ROVI I would apply that background to pharmacovigilance and clinical trial systems. I can contribute experience in data preparation and automation, and I want to learn how changes are tested and documented in a regulated environment."
+      },
+      {
+        "id": "rovi-pv",
+        "category": "Farmacovigilancia",
+        "priority": "high",
+        "questionEs": "¿Qué es la farmacovigilancia y qué pinta un sistema de datos?",
+        "questionEn": "What is pharmacovigilance and why does it need a data system?",
+        "ideaEs": "Registrar y seguir sospechas con datos completos y trazables.",
+        "ideaEn": "Record and track suspected reactions with complete, traceable data.",
+        "keywords": [
+          "casos",
+          "duplicados",
+          "trazabilidad",
+          "EudraVigilance"
+        ],
+        "answerEs": "Farmacovigilancia es detectar, evaluar y prevenir problemas relacionados con medicamentos. Si se notifica una posible reacción, el sistema ayuda a registrar el caso, comprobar si ya existe, seguir su estado y conservar el historial.\n\nUn ejemplo es detectar que dos avisos podrían corresponder al mismo paciente y acontecimiento. Yo documentaría la coincidencia para que el equipo autorizado la revise. En Europa, EudraVigilance permite intercambiar y analizar notificaciones de sospechas de reacciones adversas.",
+        "answerEn": "Pharmacovigilance is the detection, assessment and prevention of medicine-related problems. If a suspected reaction is reported, the system supports case recording, duplicate checks, status tracking and traceability.\n\nFor example, two reports may refer to the same patient and event. I would document the match for the authorised team to review. In Europe, EudraVigilance supports exchange and analysis of suspected adverse reaction reports."
+      },
+      {
+        "id": "rovi-clinical",
+        "category": "Datos clínicos",
+        "priority": "medium",
+        "questionEs": "¿Qué son un eCRF y un IRT?",
+        "questionEn": "What are an eCRF and an IRT system?",
+        "ideaEs": "eCRF recoge datos del ensayo. IRT gestiona asignación y suministro.",
+        "ideaEn": "An eCRF captures trial data. IRT manages allocation and supply.",
+        "keywords": [
+          "eCRF",
+          "IRT",
+          "ensayo clínico"
+        ],
+        "answerEs": "1. eCRF\nEs el formulario electrónico donde se registran datos que pide el protocolo, por ejemplo una visita o el resultado de una prueba.\n\n2. IRT\nEs un sistema interactivo que puede asignar participantes a grupos del ensayo y gestionar el suministro de medicación del estudio. Los permisos deben proteger el enmascaramiento cuando aplica.\n\n3. Ejemplo\nEn una visita compruebo que se registre el dato correcto en el eCRF y que el identificador que llega desde el IRT coincida con el participante correspondiente.",
+        "answerEn": "1. eCRF\nAn electronic case report form captures protocol-required data such as a study visit or a test result.\n\n2. IRT\nInteractive response technology can assign participants to study groups and manage trial medication supply. Permissions should protect blinding where applicable.\n\n3. Example\nFor a visit I would check that the correct data is recorded in the eCRF and that the identifier from IRT matches the participant."
+      },
+      {
+        "id": "rovi-uat",
+        "category": "Caso · UAT y validación",
+        "priority": "high",
+        "questionEs": "Hay una actualización en la aplicación de seguridad. ¿Cómo la probarías?",
+        "questionEn": "A safety application is being updated. How would you test it?",
+        "ideaEs": "Requisito → caso de prueba → evidencia → repetir tras corregir.",
+        "ideaEn": "Requirement → test case → evidence → retest after fixes.",
+        "keywords": [
+          "UAT",
+          "validación",
+          "evidencia",
+          "regresión"
+        ],
+        "answerEs": "1. Acordar qué debe funcionar\nConfirmaría qué cambia y qué flujos son críticos con los usuarios. Por ejemplo, guardar un caso con los campos obligatorios.\n\n2. Probar con datos ficticios\nEn pruebas, verificaría qué pasa con un caso completo, con un campo obligatorio vacío y con un usuario sin permisos. Compararía el resultado con lo esperado y revisaría si han dejado de funcionar pasos que antes iban bien.\n\n3. Documentar y repetir\nGuardaría versión, pasos, resultado y evidencia. Si hay un fallo, registraría el impacto y repetiría la prueba tras la corrección. La UAT comprueba con los usuarios que el flujo les sirve. La validación reúne evidencia de que el sistema cumple su uso previsto.",
+        "answerEn": "1. Agree on what must work\nConfirm what changed and which workflows are critical with users, such as saving a case with its required fields.\n\n2. Use synthetic test data\nIn the test environment I would try a complete case, a missing required field and a user without the appropriate permissions. I would compare expected and actual results and check existing workflows for regressions.\n\n3. Document and retest\nRecord the version, steps, result and evidence. Log the impact of any defect and retest after the fix. UAT checks that the workflow meets user needs. Validation documents that the system is fit for its intended use."
+      },
+      {
+        "id": "rovi-quality",
+        "category": "Caso · Calidad de datos",
+        "priority": "high",
+        "questionEs": "Si el panel y el sistema muestran cifras distintas, ¿cómo lo investigarías?",
+        "questionEn": "If a dashboard and the source system show different totals, how would you investigate?",
+        "ideaEs": "Alinear definiciones y comparar caso por caso.",
+        "ideaEn": "Align definitions and reconcile case by case.",
+        "keywords": [
+          "Power BI",
+          "Excel",
+          "SQL",
+          "conciliación"
+        ],
+        "answerEs": "1. Comparar lo mismo\nConfirmaría periodo, fecha de corte y qué significa un caso en cada sitio. Un informe puede contar seguimientos como filas y otro contar casos únicos.\n\n2. Localizar la diferencia\nRevisaría la actualización, los filtros y los estados. Compararía identificadores entre el origen y el informe para encontrar casos que sobran o faltan y comprobaría si una unión de tablas duplicó filas.\n\n3. Cerrar la incidencia\nDocumentaría causa, impacto y corrección. Añadiría un control de conciliación antes de publicar otro informe.",
+        "answerEn": "1. Compare like for like\nCheck period, cut-off date and the definition of a case. One report may count follow-ups as rows while the other counts unique cases.\n\n2. Locate the difference\nCheck refreshes, filters and statuses. Reconcile identifiers between the source and report to find missing or extra cases, and check whether a join duplicated rows.\n\n3. Close the issue\nDocument the cause, impact and fix. Add a reconciliation check before publishing the next report."
+      },
+      {
+        "id": "rovi-support",
+        "category": "Caso · Soporte a usuarios",
+        "priority": "high",
+        "questionEs": "Un usuario no puede guardar un caso. ¿Qué haces?",
+        "questionEn": "A user cannot save a case. What do you do?",
+        "ideaEs": "Priorizar por impacto y escalar con evidencia útil.",
+        "ideaEn": "Prioritise based on impact and escalate with useful evidence.",
+        "keywords": [
+          "incidencia",
+          "plazo",
+          "permisos",
+          "soporte"
+        ],
+        "answerEs": "Preguntaría qué estaba haciendo, desde cuándo falla, a quién afecta y si hay algún plazo de notificación en riesgo. Le pediría el mensaje de error usando el canal autorizado, sin recoger datos personales innecesarios.\n\nIntentaría reproducir el problema con datos de prueba y revisaría si puede deberse a un permiso, un campo obligatorio o un cambio reciente. Si afecta a un proceso crítico, lo escalaría según el procedimiento, informaría al usuario y confirmaría después que quedó resuelto.",
+        "answerEn": "I would ask what the user was doing, when the issue started, who is affected and whether a reporting deadline is at risk. I would get the error message through the approved channel without collecting unnecessary personal information.\n\nI would try to reproduce it with test data and check permissions, required fields and recent changes. If a critical process is affected, I would follow the escalation procedure, keep the user informed and verify resolution."
+      },
+      {
+        "id": "rovi-dashboard",
+        "category": "Datos · KPI",
+        "priority": "medium",
+        "questionEs": "¿Qué indicadores pondrías en un panel del equipo?",
+        "questionEn": "Which metrics would you put on a team dashboard?",
+        "ideaEs": "Volumen, plazos y calidad. Define qué cuenta cada indicador.",
+        "ideaEn": "Volume, timeliness and quality. Define what each metric counts.",
+        "keywords": [
+          "KPI",
+          "casos pendientes",
+          "plazos",
+          "calidad"
+        ],
+        "answerEs": "1. Carga de trabajo\nCasos nuevos, abiertos y cerrados, con antigüedad de los pendientes.\n\n2. Plazos\nPorcentaje gestionado en plazo y casos próximos a vencimiento. Definiría qué fecha inicia el reloj y qué casos aplica incluir.\n\n3. Calidad\nCampos obligatorios incompletos, posibles duplicados o errores de carga. Mostraría la fecha de actualización y validaría los totales con el sistema de origen.",
+        "answerEn": "1. Workload\nNew, open and closed cases, plus how long pending cases have been open.\n\n2. Timeliness\nShare processed on time and cases close to deadline. Define the date that starts the clock and which cases are in scope.\n\n3. Quality\nMissing required fields, possible duplicates or import errors. Show the data refresh time and reconcile totals with the source system."
+      },
+      {
+        "id": "rovi-automation",
+        "category": "Tecnología",
+        "priority": "medium",
+        "questionEs": "¿Qué automatización propondrías y cómo la controlarías?",
+        "questionEn": "What would you automate and how would you control it?",
+        "ideaEs": "Empieza con una comprobación repetitiva y valida el resultado.",
+        "ideaEn": "Start with a repeated check and validate the output.",
+        "keywords": [
+          "Python",
+          "automatización",
+          "datos de prueba",
+          "revisión"
+        ],
+        "answerEs": "Empezaría por una comprobación repetitiva, como comparar cada semana el total de casos del panel con el extracto de origen y señalar diferencias en un informe. Haría un piloto con datos ficticios o autorizados y compararía el resultado con una revisión manual.\n\nSi se plantea usar IA para resumir incidencias, probaría primero con material ficticio o autorizado y pediría revisión humana antes de usar las salidas. Mediría el tiempo ahorrado y cuántos errores detecta el proceso.",
+        "answerEn": "I would start with a repeated check, such as reconciling dashboard totals with a source extract weekly and reporting any differences. I would pilot it with synthetic or authorised data and compare the results with a manual review.\n\nIf AI were used to summarise issues, I would first test it on synthetic or authorised material and require human review before using the output. I would measure time saved and errors detected."
+      },
+      {
+        "id": "rovi-closing",
+        "category": "Encaje · Preguntas para Alejandro",
+        "priority": "medium",
+        "questionEs": "¿Qué te gustaría preguntarme sobre la beca?",
+        "questionEn": "What would you like to ask me about the internship?",
+        "ideaEs": "Averigua qué trabajo asumirías y cómo aprenderías.",
+        "ideaEn": "Learn what you would own and how you would grow.",
+        "keywords": [
+          "primer proyecto",
+          "autonomía",
+          "equipo"
+        ],
+        "answerEs": "Elegiría dos según avance la conversación.\n\n1. Primer proyecto\n«¿Qué ejemplo de proyecto real podría asumir la persona en beca durante los primeros meses?»\n\n2. Reparto del trabajo\n«¿Cómo se reparte el trabajo entre sistemas de farmacovigilancia, datos de ensayos y elaboración de informes?»\n\n3. Aprendizaje\n«¿Qué te gustaría que pudiera resolver con autonomía después de los primeros meses y cómo soléis revisar su trabajo?»",
+        "answerEn": "I would choose two depending on how the conversation goes.\n\n1. First project\n“What is a real project the intern might take on in the first few months?”\n\n2. Mix of work\n“How is the work split between pharmacovigilance systems, clinical trial data and reporting?”\n\n3. Learning\n“What would you want me to handle independently after the first few months, and how do you usually review the work?”"
+      }
+    ]
+  },
+  {
     "id": "insud-pharma-data-analyst",
     "company": "Insud Pharma",
     "role": "Data Analyst",
